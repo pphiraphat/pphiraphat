@@ -32,7 +32,7 @@ Focused on **AI**, **Computer Vision** and **Software Development**.<br>
 - 🧴 **AcneCare: Browser-based Acne Detection** (Oct 2026) | Live demo: [acne-care-six.vercel.app](https://acne-care-six.vercel.app)<br>
   Cleaned a 6-class dataset and trained a YOLO26s detector: **51.1% mAP<span>@</span>0.5** on 2,068 validation images. The model runs fully in the browser, so photos never leave the device.
 
-- 🌊 **Smart Water Salinity Monitoring Device** (Jan – Mar 2026) | Website: [iews.kmitl.ac.th](https://iews.kmitl.ac.th)<br>
+- 🌊 **Smart Water Salinity Monitoring Device** (Jan – Mar 2026) | Website: [iews.kmitl.ac.th](https://iews.kmitl.ac.th/bangkrachao)<br>
   Designed the ESP32 device workflow and control logic (calibration, temperature compensation, data transmission) and wrote the C++ LCD interface. The team device reached **< 5% average error** against standard solutions.
 
 - 📦 **Smart Parcel Locker** (Aug – Oct 2025)<br>
